@@ -13,21 +13,30 @@
 
 ## 빠른 시작
 
+Claude Code 안에서 플러그인으로 설치합니다.
+
+```
+/plugin marketplace add ziieun978/study-blog-writer-skill
+/plugin install study-blog-writer@study-blog-writer-skill
+```
+
+직접 복사해서 설치하려면 PowerShell에서 실행합니다.
+
 ```powershell
 git clone https://github.com/ziieun978/study-blog-writer-skill.git
 New-Item -ItemType Directory -Force "$HOME\.claude\skills" | Out-Null
-Copy-Item -Recurse -Force study-blog-writer-skill\.claude\skills\study-blog-writer "$HOME\.claude\skills\"
+Copy-Item -Recurse -Force study-blog-writer-skill\plugins\study-blog-writer\skills\study-blog-writer "$HOME\.claude\skills\"
 ```
 
-Claude Code를 새로 시작하면 모든 프로젝트에서 쓸 수 있습니다.
-한 프로젝트에서만 쓰려면 복사 위치를 그 프로젝트의 `.claude\skills\`로 바꾸세요.
+설치 후 Claude Code를 새로 시작하면 모든 프로젝트에서 쓸 수 있습니다.
 
 ## 사용법
 
 ```
-/study-blog-writer <폴더명>
+/study-blog-writer:study-blog-writer <폴더명>
 ```
 
+직접 복사해서 설치했다면 `/study-blog-writer <폴더명>`으로 실행합니다.
 말로 요청해도 됩니다.
 
 ```
@@ -43,8 +52,13 @@ Claude Code를 새로 시작하면 모든 프로젝트에서 쓸 수 있습니�
 ```
 study-blog-writer-skill/
 ├─ README.md
-└─ .claude/skills/study-blog-writer/
-   └─ SKILL.md
+├─ .claude-plugin/
+│  └─ marketplace.json
+└─ plugins/study-blog-writer/
+   ├─ .claude-plugin/
+   │  └─ plugin.json
+   └─ skills/study-blog-writer/
+      └─ SKILL.md
 ```
 
 ## 참고

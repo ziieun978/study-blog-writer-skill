@@ -1,0 +1,8 @@
+{
+  "name": "study-blog-writer",
+  "version": "1.0.0",
+  "description": "스터디 폴더의 README와 코드를 읽고 사용한 툴, 배운 점, 같이 알아보면 좋은 팁(출처와 확인일 포함)을 정리해 블로그용 마크다운 초안을 만듭니다.",
+  "author": {
+    "name": "ziieun978"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "study-blog-writer-skill",
+  "description": "스터디 폴더를 블로그용 마크다운 초안으로 정리하는 스킬",
+  "owner": {
+    "name": "ziieun978"
+  },
+  "plugins": [
+    {
+      "name": "study-blog-writer",
+      "source": "./plugins/study-blog-writer",
+      "description": "스터디 폴더의 README와 코드를 읽고 사용한 툴, 배운 점, 같이 알아보면 좋은 팁(출처와 확인일 포함)을 정리해 블로그용 마크다운 초안을 만듭니다."
+    }
+  ]
+}
